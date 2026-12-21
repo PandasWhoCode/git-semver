@@ -27,7 +27,7 @@ jobs:
           ref: ${{ github.ref }}
 
       - name: Setup git-semver
-        uses: PandasWhoCode/setup-git-semver@4a08b22d3649790f5f769fe6ad507940d7400848 # v1.0.7
+        uses: PandasWhoCode/setup-git-semver@b820991c162d51f81f309c522b2b595d97d645eb # v1.0.8
         with:
           version: latest
 
@@ -52,7 +52,7 @@ jobs:
           ref: ${{ github.ref }}
 
       - name: Setup git-semver
-        uses: PandasWhoCode/setup-git-semver@4a08b22d3649790f5f769fe6ad507940d7400848 # v1.0.7
+        uses: PandasWhoCode/setup-git-semver@b820991c162d51f81f309c522b2b595d97d645eb # v1.0.8
         with:
           version: latest
 
